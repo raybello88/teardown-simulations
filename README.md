@@ -1,2 +1,2 @@
-# teardown-simulations
+# ray-simulations
 Simulaciones HTML generadas por Teardown
